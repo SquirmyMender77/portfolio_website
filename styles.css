@@ -1,0 +1,250 @@
+/* Portfolio site styles.
+   Palette:
+     navy    #0f2040  — headers, dark backgrounds
+     crimson #e8000d  — accents: heading rules, card edge, tags
+     ink     #1a1a1a  — body text
+     gray    #555555  — secondary text
+     line    #d8d8d8  — card borders
+   No gradients, no shadows, no animation. One system font stack,
+   one column, left-aligned. Change a color here and the whole site updates. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Arial, Helvetica,
+    sans-serif;
+  color: #1a1a1a;
+  line-height: 1.6;
+  background: #ffffff;
+}
+
+/* ---------- Top navigation ---------- */
+
+nav {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.9rem 1.5rem;
+  background: #0f2040;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.brand {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.nav-links a {
+  margin-left: 1.25rem;
+  font-size: 1rem;
+}
+
+/* ---------- Hero ---------- */
+
+#hero {
+  background: #0f2040;
+  color: #ffffff;
+  padding: 3rem 1.5rem;
+  text-align: left;
+  border-top: 0.35rem solid #e8000d;
+}
+
+#hero h1 {
+  margin: 0 0 0.25rem;
+  font-size: 2.5rem;
+  line-height: 1.1;
+}
+
+.tagline {
+  margin: 0 0 0.75rem;
+  font-size: 1.5rem;
+  color: #c0c8d8;
+}
+
+.subtitle,
+.contact-line {
+  margin: 0.25rem 0;
+  font-size: 1.05rem;
+  color: #c0c8d8;
+}
+
+/* ---------- Sections ---------- */
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1.5rem 2rem;
+}
+
+section {
+  padding-top: 2.5rem;
+}
+
+section h2 {
+  margin: 0 0 1.25rem;
+  padding-bottom: 0.4rem;
+  font-size: 1.6rem;
+  color: #0f2040;
+  border-bottom: 2px solid #e8000d;
+}
+
+/* ---------- Skill chips ---------- */
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.chip {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  border: 1px solid #0f2040;
+  background: #ffffff;
+  color: #0f2040;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+/* ---------- Project / hardware cards ---------- */
+
+.card {
+  background: #ffffff;
+  border: 1px solid #d8d8d8;
+  border-left: 3px solid #e8000d;
+  border-radius: 4px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.card h3 {
+  margin: 0 0 0.15rem;
+  font-size: 1.35rem;
+  color: #0f2040;
+}
+
+.card-tag {
+  margin: 0 0 0.75rem;
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: #e8000d;
+}
+
+.card ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.card li {
+  margin-bottom: 0.4rem;
+}
+
+.in-progress {
+  display: inline-block;
+  padding: 0.1rem 0.6rem;
+  margin-left: 0.5rem;
+  border-radius: 4px;
+  border: 1px solid #e8000d;
+  background: #ffffff;
+  color: #e8000d;
+  font-size: 0.8rem;
+  vertical-align: middle;
+}
+
+/* ---------- Blob example map ---------- */
+
+.map {
+  display: grid;
+  grid-template-columns: repeat(4, 2.5rem);
+  gap: 0.2rem;
+  margin-top: 1rem;
+}
+
+.cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.3rem;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.cell.building {
+  background: #0f2040;
+  color: #ffffff;
+}
+
+.cell.street {
+  background: #dddddd;
+  color: #1a1a1a;
+}
+
+.cell.person {
+  background: #e8000d;
+  color: #ffffff;
+}
+
+.caption {
+  margin: 0.5rem 0 0;
+  font-size: 0.9rem;
+  color: #555555;
+}
+
+/* ---------- Contact + footer ---------- */
+
+#contact {
+  text-align: left;
+}
+
+#contact .note {
+  font-style: italic;
+  color: #555555;
+}
+
+footer {
+  padding: 1.5rem;
+  text-align: center;
+  background: #0f2040;
+  color: #c0c8d8;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 700px) {
+  #hero h1 {
+    font-size: 2.4rem;
+  }
+
+  .tagline {
+    font-size: 1.2rem;
+  }
+
+  .nav-links a {
+    margin-left: 0.75rem;
+  }
+
+  .card {
+    padding: 1rem;
+  }
+}
